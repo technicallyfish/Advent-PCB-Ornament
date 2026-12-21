@@ -4,6 +4,9 @@
 
 This is the LED chaser PCB ornament I made for Hack Club Advent Day 6! The design is inspired by my star sign (cancer) :D
 
+![schematic](https://github.com/technicallyfish/Advent-PCB-Ornament/blob/main/pcb_sch.png)
+![pcb-file](https://github.com/technicallyfish/Advent-PCB-Ornament/blob/main/pcb_board.png)
+
 ### Bill of Materials
 
 - 9 LEDs
