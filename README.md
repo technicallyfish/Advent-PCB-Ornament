@@ -4,6 +4,8 @@
 
 This is the LED chaser PCB ornament I made for Hack Club Advent Day 6! The design is inspired by my star sign (cancer) :D
 
+I drew/designed the shape and silkscreen by hand on procreate beofre converting and importing it into kicad.
+
 ![schematic](https://github.com/technicallyfish/Advent-PCB-Ornament/blob/main/pcb_sch.png)
 ![pcb-file](https://github.com/technicallyfish/Advent-PCB-Ornament/blob/main/pcb_board.png)
 
